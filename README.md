@@ -93,6 +93,8 @@ draft: false # true 则不会被构建
 
 4. 部署完成后会得到一个 `*.edgeone.app` 的免费域名，可以直接访问。
 
+5. 拿到域名后，把 `astro-paper.config.ts` 里的 `site.url` 改成它（例如 `https://your-project.edgeone.app/`），再推送一次，让 RSS、sitemap 和 OG 图里的链接指向正确地址。
+
 绑定自己的域名时，国内节点需要域名已完成 ICP 备案；没有备案的话可以先用默认域名，或把域名解析到境外节点。
 
 ## 目录结构

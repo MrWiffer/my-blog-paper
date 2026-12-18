@@ -1,6 +1,7 @@
 {
   "name": "my-blog-paper",
   "type": "module",
+  "packageManager": "pnpm@11.29.1",
   "version": "7.2.1",
   "engines": {
     "node": ">=22.23.4"
