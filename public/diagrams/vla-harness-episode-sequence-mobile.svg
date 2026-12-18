@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1040" viewBox="0 0 720 1040" role="img">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d8a86e"/></marker>
+<marker id="arrowBoth" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d8a86e"/></marker>
+<marker id="arrowMuted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9c9fa5"/></marker>
+</defs>
+<rect width="720" height="1040" rx="14" fill="#0b0d10"/>
+<rect x="1" y="1" width="718" height="1038" rx="13" fill="none" stroke="#2a2f3a"/>
+<text x="36" y="52" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="30" font-weight="700" fill="#e9e7e2" text-anchor="start" opacity="1.0">一个 sync episode 的生命周期</text>
+<text x="36" y="80" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="17" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">控制面两次握手，数据面每一步一次往返</text>
+<line x1="36" y1="98" x2="684" y2="98" stroke="#2a2f3a"/>
+<text x="36" y="128" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="700" fill="#d8a86e" letter-spacing="1">控制面</text>
+<line x1="36" y1="140" x2="684" y2="140" stroke="#2a2f3a"/>
+<circle cx="52" cy="170" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="176" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">1</text>
+<text x="84" y="176" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Orchestrator → Runner</text>
+<text x="84" y="201" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">run_episode(task, max_steps)</text>
+<circle cx="52" cy="228" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="234" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">2</text>
+<text x="84" y="234" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Runner → Benchmark</text>
+<text x="84" y="259" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">start_episode / get_observation</text>
+<circle cx="52" cy="286" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="292" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">3</text>
+<text x="84" y="292" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Runner → Connection</text>
+<text x="84" y="317" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">start_episode(step_dt)</text>
+<circle cx="52" cy="344" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="350" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">4</text>
+<text x="84" y="350" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Connection → ModelServer</text>
+<text x="84" y="375" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">EPISODE_START</text>
+<circle cx="52" cy="402" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="408" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">5</text>
+<text x="84" y="408" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">ModelServer → Connection</text>
+<text x="84" y="433" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">EPISODE_READY</text>
+<text x="36" y="480" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="700" fill="#d8a86e" letter-spacing="1">数据面 · 每一步循环</text>
+<line x1="36" y1="492" x2="684" y2="492" stroke="#2a2f3a"/>
+<circle cx="52" cy="522" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="528" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">6</text>
+<text x="84" y="528" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Runner → Connection → ModelServer</text>
+<text x="84" y="553" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">OBSERVATION</text>
+<circle cx="52" cy="580" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="586" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">7</text>
+<text x="84" y="586" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">ModelServer → Connection → Runner</text>
+<text x="84" y="611" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">ACTION</text>
+<circle cx="52" cy="638" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="644" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">8</text>
+<text x="84" y="644" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Runner → Benchmark</text>
+<text x="84" y="669" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">apply_action / is_done / obs</text>
+<text x="36" y="720" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="700" fill="#d8a86e" letter-spacing="1">收尾</text>
+<line x1="36" y1="732" x2="684" y2="732" stroke="#2a2f3a"/>
+<circle cx="52" cy="762" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="768" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">9</text>
+<text x="84" y="768" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Runner → Connection</text>
+<text x="84" y="793" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">end_episode(result)</text>
+<circle cx="52" cy="820" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="826" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">10</text>
+<text x="84" y="826" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Connection → ModelServer</text>
+<text x="84" y="851" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">EPISODE_END</text>
+<circle cx="52" cy="878" r="15" fill="#151922" stroke="#2a2f3a"/>
+<text x="52" y="884" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="600" fill="#d8a86e" text-anchor="middle" opacity="1.0">11</text>
+<text x="84" y="884" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="600" fill="#e9e7e2" text-anchor="start" opacity="1.0">Runner → Orchestrator</text>
+<text x="84" y="909" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="19" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">episode_result</text>
+<text x="36" y="960" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">⑥–⑧ 重复，直到 is_done 或 max_steps。</text>
+<text x="36" y="988" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="16" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">EPISODE_READY 只在双方 HELLO 都声明能力时等待；</text>
+<text x="36" y="1010" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="16" font-weight="400" fill="#9c9fa5" text-anchor="start" opacity="1.0">旧服务端没有它，就跳过等待，保持兼容。</text>
+</svg>

@@ -1,0 +1,34 @@
+/* Register design tokens for Tailwind v4 */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --font-app: var(--font-google-sans-code);
+}
+
+/* Light theme values — warm paper, ink and bronze */
+:root,
+[data-theme="light"] {
+  --background: #fbfaf7;
+  --foreground: #1b1c1f;
+  --accent: #8a5a2b;
+  --accent-foreground: #fffdf8;
+  --muted: #f1eee8;
+  --muted-foreground: #6d6f74;
+  --border: #e6e2da;
+}
+
+/* Dark theme values — near-black, warm ink, muted gold */
+[data-theme="dark"] {
+  --background: #0a0b0d;
+  --foreground: #e9e7e2;
+  --accent: #d8a86e;
+  --accent-foreground: #17120b;
+  --muted: #16181c;
+  --muted-foreground: #9c9fa5;
+  --border: #202329;
+}
