@@ -1,15 +1,15 @@
 ---
 title: "关于"
-description: "关于Wiffer，以及这个博客。"
+description: "关于 wangyong，以及这个博客。"
 ---
 
-你好，我是Wiffer。
+你好，我是 wangyong。
 
 这里是我的数字花园，写点技术、思考和日常。
 
 ## 联系我
 
-- GitHub：[@MrWiffer](https://github.com/MrWiffer)
+- GitHub：[wangyong](https://github.com/MrWiffer)
 - 邮箱：yongwang187@163.com
 - 订阅：[RSS](/rss.xml)
 

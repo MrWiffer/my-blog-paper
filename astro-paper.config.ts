@@ -5,7 +5,7 @@ export default defineAstroPaperConfig({
     url: "https://my-blog.yongwang187.workers.dev/",
     title: "wangyong的博客",
     description: "光而不耀，静水深流",
-    author: "Wiffer",
+    author: "wangyong",
     profile: "https://github.com/MrWiffer",
     ogImage: "default-og.jpg",
     lang: "zh-CN",
