@@ -1,6 +1,6 @@
 # 我的博客
 
-基于 [Astro](https://astro.build/) + [AstroPaper](https://github.com/satnaing/astro-paper) 的个人博客，暗色、极简，部署在腾讯云 EdgeOne Pages。
+基于 [Astro](https://astro.build/) + [AstroPaper](https://github.com/satnaing/astro-paper) 的个人博客，暗色、极简，部署在 Cloudflare Workers。
 
 ## 本地开发
 
@@ -80,22 +80,22 @@ draft: false # true 则不会被构建
 
 默认是暗色模式，右上角可以切换；用户的选择会存在浏览器里。
 
-## 部署到 EdgeOne Pages
+## 部署到 Cloudflare Workers
+
+站点是纯静态产物，通过 Cloudflare Workers 的 Static Assets 托管。
 
 1. 把仓库推到 GitHub。
-2. 在腾讯云 EdgeOne Pages 控制台新建项目，导入这个仓库。
-3. 构建设置（`edgeone.json` 已经写好，一般会自动识别）：
+2. 在 Cloudflare Dashboard 的 Workers & Pages 新建项目，导入这个仓库。
+3. 构建设置：
 
-   - 安装命令：`pnpm install --frozen-lockfile`
    - 构建命令：`pnpm build`
    - 输出目录：`dist`
-   - Node 版本：`24.11.0`
+   - 构建环境变量：`NODE_VERSION=24`、`PNPM_VERSION=11.29.1`
 
-4. 部署完成后会得到一个 `*.edgeone.app` 的免费域名，可以直接访问。
+4. 仓库根目录的 `wrangler.jsonc` 已声明 `assets.directory = ./dist`，部署时 Wrangler 会直接上传静态文件，不会安装 Cloudflare 适配器。
+5. 部署完成后会得到一个 `*.workers.dev` 域名，也可以在项目的 Custom Domains 里绑定自己的域名。
 
-5. 拿到域名后，把 `astro-paper.config.ts` 里的 `site.url` 改成它（例如 `https://your-project.edgeone.app/`），再推送一次，让 RSS、sitemap 和 OG 图里的链接指向正确地址。
-
-绑定自己的域名时，国内节点需要域名已完成 ICP 备案；没有备案的话可以先用默认域名，或把域名解析到境外节点。
+拿到域名后，把 `astro-paper.config.ts` 里的 `site.url` 改成它，再推送一次，让 RSS、sitemap 和 OG 图里的链接指向正确地址。
 
 ## 目录结构
 
@@ -122,4 +122,4 @@ public/               静态资源（favicon、默认 OG 图）
 - 中文行高调大到 1.9，去掉中文标题的斜体
 - 首页文案、关于页改为中文，示例文章移到 `docs/examples/`
 - 自定义 favicon 与默认 OG 图
-- 新增 `edgeone.json` 用于 EdgeOne Pages 构建
+- 字体改为本地 woff2，使用 `fontProviders.local()`，构建时不再依赖 Google Fonts

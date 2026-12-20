@@ -9,7 +9,7 @@ description: 第一篇文章，记录这个博客是怎么搭起来的。
 
 这是这个博客的第一篇文章。
 
-博客用 [Astro](https://astro.build/) + [AstroPaper](https://github.com/satnaing/astro-paper) 搭起来，托管在腾讯云 EdgeOne Pages 上。写文章只需要新建一个 Markdown 文件，提交推送，剩下的交给自动构建。
+博客用 [Astro](https://astro.build/) + [AstroPaper](https://github.com/satnaing/astro-paper) 搭起来，托管在 Cloudflare Workers 上。写文章只需要新建一个 Markdown 文件，提交推送，剩下的交给自动构建。
 
 ## 怎么写一篇新文章
 
@@ -32,7 +32,7 @@ draft: false
 ```bash
 pnpm dev      # 本地预览
 pnpm build    # 构建
-git push      # 推送到 GitHub，EdgeOne Pages 自动部署
+git push      # 推送到 GitHub，Cloudflare Workers 自动部署
 ```
 
 ## 接下来要做的事
