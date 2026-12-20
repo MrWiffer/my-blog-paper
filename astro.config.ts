@@ -70,16 +70,71 @@ export default defineConfig({
     {
       name: "Google Sans Code",
       cssVariable: "--font-google-sans-code",
-      provider: fontProviders.google(),
+      provider: fontProviders.local(),
+      options: {
+        variants: [
+          {
+            weight: 300,
+            style: "normal",
+            src: [
+              {
+                url: "./src/assets/fonts/google-sans-code-latin-300-normal.woff2",
+              },
+            ],
+          },
+          {
+            weight: 400,
+            style: "normal",
+            src: [
+              {
+                url: "./src/assets/fonts/google-sans-code-latin-400-normal.woff2",
+              },
+            ],
+          },
+          {
+            weight: 500,
+            style: "normal",
+            src: [
+              {
+                url: "./src/assets/fonts/google-sans-code-latin-500-normal.woff2",
+              },
+            ],
+          },
+          {
+            weight: 600,
+            style: "normal",
+            src: [
+              {
+                url: "./src/assets/fonts/google-sans-code-latin-600-normal.woff2",
+              },
+            ],
+          },
+          {
+            weight: 700,
+            style: "normal",
+            src: [
+              {
+                url: "./src/assets/fonts/google-sans-code-latin-700-normal.woff2",
+              },
+            ],
+          },
+          {
+            weight: 400,
+            style: "italic",
+            src: [
+              {
+                url: "./src/assets/fonts/google-sans-code-latin-400-italic.woff2",
+              },
+            ],
+          },
+        ],
+      },
       fallbacks: [
         "PingFang SC",
         "Hiragino Sans GB",
         "Microsoft YaHei",
         "monospace",
       ],
-      weights: [300, 400, 500, 600, 700],
-      styles: ["normal", "italic"],
-      formats: ["woff", "ttf"],
     },
   ],
   env: {
