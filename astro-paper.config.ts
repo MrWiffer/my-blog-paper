@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://your-domain.com/",
+    url: "https://my-blog.yongwang187.workers.dev/",
     title: "Wiffer的博客",
     description: "光而不耀，静水深流",
     author: "Wiffer",
